@@ -151,6 +151,13 @@ a:focus {
     }
 }
 
+@media (max-width: 575.98px) {
+    .top-bar .logo h1 {
+        font-size: 18px;
+        white-space: nowrap;
+    }
+}
+
 
 /**********************************/
 /*********** Nav Bar CSS **********/
@@ -618,6 +625,10 @@ a:focus {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.about .about-img img.about-logo {
+    object-fit: contain;
 }
 
 .about .about-text p {
